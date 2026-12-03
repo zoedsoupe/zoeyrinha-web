@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.3.0](https://github.com/zoedsoupe/zoeyrinha-web/compare/v0.2.0...v0.3.0) (2026-12-03)
+
+
+### Features
+
+* **talks:** add elixir meetup 2026 ([eb68e15](https://github.com/zoedsoupe/zoeyrinha-web/commit/eb68e15903c6b0a877396c49c34ffd6d7c7252b9))
+
 ## [0.2.0](https://github.com/zoedsoupe/zoeyrinha-web/compare/v0.1.0...v0.2.0) (2026-11-26)
 
 
