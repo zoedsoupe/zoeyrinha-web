@@ -3,7 +3,8 @@
   description: "Federar de verdade, escolher algoritmos, exigir portabilidade e construir capacidade coletiva no Brasil, sem transformar soberania em autarquia.",
   tags: ~w(open-social atproto activitypub soberania-digital brasil taina),
   series: "soberania-digital",
-  series_index: 1
+  series_index: 1,
+  bsky_thread: "at://did:plc:4rt5dyqvarrbolr7qmfcbcsm/app.bsky.feed.post/3n3uebywmnjil",
 }
 ---
 

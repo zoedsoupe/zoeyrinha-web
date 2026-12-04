@@ -3,7 +3,8 @@
   description: "Ou, a saga que vivi implementando um PDS ATproto do 0 e migrando minha conta do BlueSky de verdade: portabilidade, identidade, operação e os limites do self-hosting.",
   tags: ~w(elixir atproto pesque open-social soberania-digital),
   series: "soberania-digital",
-  series_index: 0
+  series_index: 0,
+  bsky_thread: "at://did:plc:4rt5dyqvarrbolr7qmfcbcsm/app.bsky.feed.post/3n3uebyrwxail",
 }
 ---
 
