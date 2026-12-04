@@ -12,7 +12,7 @@ defmodule Zoeyrinha.Bsky.HTTP do
   @behaviour Zoeyrinha.Bsky.Client
 
   @appview "https://public.api.bsky.app/xrpc"
-  @pds "https://bsky.social/xrpc"
+  @pds "https://pds.zeetech.io/xrpc"
 
   @impl true
   def login(identifier, password) do
