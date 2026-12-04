@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.3.1](https://github.com/zoedsoupe/zoeyrinha-web/compare/v0.3.0...v0.3.1) (2026-12-04)
+
+
+### Bug Fixes
+
+* correct personal PDS url ([ec94cff](https://github.com/zoedsoupe/zoeyrinha-web/commit/ec94cff715faec86805a3e14a522bffa06c6f4f4))
+
 ## [0.3.0](https://github.com/zoedsoupe/zoeyrinha-web/compare/v0.2.0...v0.3.0) (2026-12-03)
 
 
