@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.3.2](https://github.com/zoedsoupe/zoeyrinha-web/compare/v0.3.1...v0.3.2) (2026-12-18)
+
+
+### Bug Fixes
+
+* melhora estrutura dos ultimos 2 posts ([13dfe3b](https://github.com/zoedsoupe/zoeyrinha-web/commit/13dfe3b2334bdc6c87b51eb1741663d494a8b70a))
+
 ## [0.3.1](https://github.com/zoedsoupe/zoeyrinha-web/compare/v0.3.0...v0.3.1) (2026-12-04)
 
 
