@@ -19,6 +19,7 @@ defmodule ZoeyrinhaWeb.Router do
   scope "/", ZoeyrinhaWeb do
     pipe_through [:browser]
 
+    get "/.well-known/atproto-did", Plugs.AtprotoRedirect, []
     get "/", LandingController, :show
 
     get "/cv", CVController, :show
