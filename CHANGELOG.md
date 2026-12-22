@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.4.0](https://github.com/zoedsoupe/zoeyrinha-web/compare/v0.3.2...v0.4.0) (2026-12-22)
+
+
+### Features
+
+* serve own did ([cd0d626](https://github.com/zoedsoupe/zoeyrinha-web/commit/cd0d626b29deda24e60e2560878df6314160ca23))
+
 ## [0.3.2](https://github.com/zoedsoupe/zoeyrinha-web/compare/v0.3.1...v0.3.2) (2026-12-18)
 
 
