@@ -87,4 +87,4 @@ MIT. Veja [LICENSE](./LICENSE).
 ---
 
 [@zoedsoupe](https://github.com/zoedsoupe) ·
-[zoey.spessanha@zeetech.io](mailto:zoey.spessanha@zeetech.io)
+[zoey@zeetech.io](mailto:zoey@zeetech.io)

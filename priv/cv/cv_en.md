@@ -8,7 +8,7 @@ Campos dos Goytacazes, Rio de Janeiro, Brazil
 
 ## Contact
 
-- **Email:** zoey.spessanha@zeetech.io
+- **Email:** zoey@zeetech.io
 - **LinkedIn:** [linkedin.com/in/zoedsoupe](https://www.linkedin.com/in/zoedsoupe)
 
 ---

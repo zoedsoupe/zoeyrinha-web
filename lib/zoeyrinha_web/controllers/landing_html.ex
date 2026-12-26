@@ -176,7 +176,7 @@ defmodule ZoeyrinhaWeb.LandingHTML do
             <span class="text-gray-light">@zoedsoupe.zeetech.io</span>
           </li>
           <li>
-            <a href="mailto:zoey.spessanha@zeetech.io">zoey.spessanha@zeetech.io</a>
+            <a href="mailto:zoey@zeetech.io">zoey@zeetech.io</a>
             <span class="text-gray-light">{gettext("for the good conversations")}</span>
           </li>
         </ul>

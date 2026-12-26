@@ -8,7 +8,7 @@ Campos dos Goytacazes, Rio de Janeiro, Brasil
 
 ## Contato
 
-- **Email:** zoey.spessanha@zeetech.io
+- **Email:** zoey@zeetech.io
 - **Telefone:** +55 22 93619-2983
 - **LinkedIn:** [linkedin.com/in/zoedsoupe](https://www.linkedin.com/in/zoedsoupe)
 

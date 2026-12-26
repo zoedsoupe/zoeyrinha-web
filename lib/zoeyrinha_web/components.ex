@@ -224,7 +224,7 @@ defmodule ZoeyrinhaWeb.Components do
         bsky
       </a>
       <a
-        href="mailto:zoey.spessanha@zeetech.io"
+        href="mailto:zoey@zeetech.io"
         class="text-gray-light hover:text-pink transition-colors"
       >
         email
